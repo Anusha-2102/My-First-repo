@@ -1,0 +1,3 @@
+Name: Anusha Sirlam
+Course: BSc Computer Science
+One thing learned about GitHub: I learned that GitHub makes it super easy to work with others on code without messing things up — thanks to version control
